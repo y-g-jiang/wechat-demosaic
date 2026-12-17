@@ -1,0 +1,4 @@
+interface:
+  display_name: "马赛克文字反推"
+  short_description: "在 Windows 上反推微信截图的马赛克文字，区分像素证据和上下文猜测"
+  default_prompt: "用 $recover-mosaic-text 反推这张截图里的文字，逐格验证，并标注有多种解的字符。"
