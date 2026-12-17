@@ -1,1 +1,1 @@
-# wechat-demosaic-skill
+# wechat-demosaic-net
