@@ -4,6 +4,8 @@
 
 常用字库、完整字库、只看绿色通道和允许 1 级误差这四组结果都复现了。我还把第三条的“我”故意换成“他”，脚本准确指出了出错的行和字位，并找到了 6 个不匹配的色块。
 
+<img width="1440" height="681" alt="image" src="https://github.com/user-attachments/assets/5b906e78-497f-483a-9ada-a6704fb7cdec" />
+
 ## 使用方法
 
 下载并解压本仓库，保留 [`recover-mosaic-text`](skills/recover-mosaic-text/) 整个目录。用 Codex 打开仓库根目录，附上有权处理的原尺寸截图，发送这段话即可。
